@@ -1,0 +1,13 @@
+# Cascade County, MT Median Household Income: $67,690
+
+> The median household in Cascade County, MT makes $67,690 a year, 7% less than in Montana. Typical rent takes 17% of it.
+
+## Key figures
+
+1. What income do you need to rent in Cascade County? About $37,560 a year for the typical rent of $939, if rent is 30% of income.
+2. The median household in Cascade County, MT makes $67,690 a year, 7% less than in Montana. Typical rent takes 17% of it.
+3. What is the median household income in Cascade County, MT? $67,690 a year, or $5,641 a month.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/median-income/cascade-county-mt](https://www.aptologia.com/us/median-income/cascade-county-mt)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
