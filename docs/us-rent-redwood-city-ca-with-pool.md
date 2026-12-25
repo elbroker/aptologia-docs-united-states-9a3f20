@@ -1,0 +1,12 @@
+# 19 Apartments for Rent in Redwood City, CA with a Pool
+
+> Apartments for Rent in Redwood City, CA with a Pool: 19 listings, from $3,470. Median $4,332/mo. Prices in USD per month. Figures from active listings,…
+
+## Key findings
+
+1. What is the median rent of apartments with a pool for rent in Redwood City, CA? There are 19 apartments with a pool for rent in Redwood City, CA today. The median rent is $4,332 per month; 8 in 10 are between $3,470 and $5,763. Per sq ft: $5.44.
+2. How many apartments with a pool for rent in Redwood City, CA are there? 19 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/redwood-city-ca/with-pool](https://www.aptologia.com/us/rent/redwood-city-ca/with-pool)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

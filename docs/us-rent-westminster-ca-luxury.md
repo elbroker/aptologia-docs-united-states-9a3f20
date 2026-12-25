@@ -1,0 +1,12 @@
+# 17 Luxury Apartments for Rent in Westminster, CA (from $3,860)
+
+> Luxury Apartments for Rent in Westminster, CA: 17 listings, from $3,860. Median $4,500/mo. Prices in USD per month. Figures from active listings, without…
+
+## Key findings
+
+1. What is the median rent of luxury apartments for rent in Westminster, CA? There are 17 luxury apartments for rent in Westminster, CA today. The median rent is $4,500 per month; 8 in 10 are between $3,860 and $5,640. Per sq ft: $2.59.
+2. How many luxury apartments for rent in Westminster, CA are there? 17 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/westminster-ca/luxury](https://www.aptologia.com/us/rent/westminster-ca/luxury)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
